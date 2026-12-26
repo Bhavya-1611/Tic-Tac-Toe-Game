@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="heading">Tic Tac Toe Game</h1>
+        <p id="head_para">Let's Play</p>
+
+        <div class="gamemode">
+            <button id="two-player">2 Players</button>
+            <button id="comp">vs Computer</button>
+        </div>
+
+        <div class="scorecard">
+            <div class="class">
+                <h3>Player X</h3>
+                <p id="x-score">0</p>
+            </div>
+
+            <div class="class">
+                <h3>Draw</h3>
+                <p id="draw">0</p>
+            </div>
+
+            <div class="class">
+                <h3>Player O</h3>
+                <p id="y-score">0</p>
+            </div>
+        </div>
+
+        <div class="status">
+           <h2> Player X's Turn</h2>
+        </div>
+
+        <div class="game-grid" id="game-grid">
+    <!-- 9 cells will be added using JavaScript -->
+        </div>
+
+        
+<!-- Game Result -->
+        <div class="game-result" id="game-result">
+            <h2 id="result-message"></h2>
+        </div>
+
+<!-- Game Controls -->
+        <div class="game-controls">
+            <button id="restart-btn">Restart Game</button>
+            <button id="reset-btn">Reset Score</button>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
